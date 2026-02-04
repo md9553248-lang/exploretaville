@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Itinéraires - ExploreTaVille</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+    <h1>ExploreTaVille</h1>
+
+    <div class="menu-toggle" id="menu-toggle">
+        ☰
+    </div>
+
+    <nav id="nav-menu">
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="lieux.html">Lieux à visiter</a></li>
+            <li><a href="itineraires.html">Itinéraires</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <!-- Section des choix d'itinéraire -->
+    <section class="itineraire-filtres">
+        <button class="itin-btn" data-duration="1">1 jour</button>
+        <button class="itin-btn" data-duration="2">2 jours</button>
+        <button class="itin-btn" data-duration="7">1 semaine</button>
+    </section>
+
+    <!-- Section affichage de l'itinéraire -->
+    <section class="itineraire-container">
+        <ul id="itineraire-list">
+            <li>Sélectionnez une durée pour voir l’itinéraire.</li>
+        </ul>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 ExploreTaVille. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

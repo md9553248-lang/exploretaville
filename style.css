@@ -1,0 +1,260 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: arial, sans-serif;
+}
+
+body{
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+header{
+    background-color: #2c3e50;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+
+}
+header nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+}
+
+
+header nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+header nav ul li a:hover{
+    color: #e74c3c;
+
+}
+
+.hero{
+    text-align: center;
+    padding: 100px 20px;
+    background: url(zig.png)no-repeat center;
+    color: #fff;
+}
+.hero h2{
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+}
+.btn{
+    background-color: #e74c3c;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 10px;
+}
+.btn:hover{
+    background-color: #c0392b;
+
+}
+
+footer{
+    background-color: #2c3e50;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 40px;
+}
+
+/* Section des filtres */
+.filters {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.filter-btn {
+    padding: 10px 15px;
+    margin: 0 5px;
+    border: none;
+    background-color: #3498db;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.filter-btn:hover {
+    background-color: #2980b9;
+}
+
+/* Conteneur des cartes */
+.lieux-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 0 20px 40px 20px;
+}
+
+/* Carte individuelle */
+.lieu-card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    width: 250px;
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.lieu-card:hover {
+    transform: scale(1.05);
+}
+
+.lieu-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.lieu-card h3 {
+    margin: 15px 0 10px 0;
+}
+
+.lieu-card p {
+    padding: 0 15px 15px 15px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* Boutons d'itinéraire */
+.itineraire-filtres {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.itin-btn {
+    padding: 10px 15px;
+    margin: 0 5px;
+    border: none;
+    background-color: #27ae60;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.itin-btn:hover {
+    background-color: #1e8449;
+}
+
+/* Liste d'itinéraire */
+.itineraire-container {
+    max-width: 600px;
+    margin: auto;
+    padding: 0 20px 40px 20px;
+}
+
+#itineraire-list li {
+    background-color: #fff;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Section Contact */
+.contact-section {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 0 20px 40px 20px;
+    text-align: center;
+}
+
+.contact-section h2 {
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+button[type="submit"] {
+    padding: 10px;
+    border: none;
+    background-color: #e67e22;
+    color: #fff;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: #d35400;
+}
+
+#form-message {
+    margin-top: 15px;
+    font-weight: bold;
+    color: green;
+}
+/* Menu mobile */
+.menu-toggle {
+    display: none;
+    font-size: 2rem;
+    cursor: pointer;
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    header nav {
+        display: none;
+    }
+
+    header nav.active {
+        display: block;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        background-color: #2c3e50;
+        padding: 10px 0;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.6s ease;
+}
+
+.fade-in.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+button, .btn {
+    transition: transform 0.2s ease;
+}
+
+button:hover, .btn:hover {
+    transform: scale(1.05);
+}
